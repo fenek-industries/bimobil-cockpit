@@ -1,1 +1,1 @@
-Faye PRO 1.9.4 – Alle Dateien gemeinsam auf HTTPS-Webspace hochladen. index.html in Safari öffnen. Originalmotiv eingebettet. Offline- und Sensorfunktion auf iPad testen.
+Faye PRO 1.9.5 – Alle Dateien gemeinsam auf HTTPS-Webspace hochladen. index.html in Safari öffnen. Originalmotiv eingebettet. Offline- und Sensorfunktion auf iPad testen.
