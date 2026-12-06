@@ -1,8 +1,8 @@
-Faye PRO 1.9.12 – Alle Dateien gemeinsam auf HTTPS-Webspace hochladen. index.html in Safari öffnen. Originalmotiv eingebettet. Offline- und Sensorfunktion auf iPad testen.
-V1.9.12: Musik startet Faye Musikbibliothek per Kurzbefehle-URL. Play/Pause und Titelwechsel steuern im Apple-Modus die drei gleichnamigen Faye-Kurzbefehle. MP3 öffnet den lokalen Import. App-Wechsel und Rückkehr auf iPad testen; kein Live-Titelstatus von Apple Musik.
+Faye PRO 1.9.13 – Alle Dateien gemeinsam auf HTTPS-Webspace hochladen. index.html in Safari öffnen. Originalmotiv eingebettet. Offline- und Sensorfunktion auf iPad testen.
+V1.9.13: Musik startet Faye Musikbibliothek per Kurzbefehle-URL. Play/Pause und Titelwechsel steuern im Apple-Modus die drei gleichnamigen Faye-Kurzbefehle. MP3 öffnet den lokalen Import. App-Wechsel und Rückkehr auf iPad testen; kein Live-Titelstatus von Apple Musik.
 
-1.9.12: Apple source persists across shortcut callbacks; MP3 dialog independent.
+1.9.13: Apple source persists across shortcut callbacks; MP3 dialog independent.
 
 Apple shortcuts: direct invocation, no callback; return manually if necessary.
 
-1.9.12: Optionaler unsichtbarer Shortcut-Aufruf (Einstellungen), direkter Aufruf bleibt Standard. ICY-Metadaten nur bei CORS-Freigabe; Apple-Titel manuell aus Zwischenablage (Titel | Interpret). Kein garantierter PWA-Rücksprung.
+1.9.13: Optionaler unsichtbarer Shortcut-Aufruf (Einstellungen), direkter Aufruf bleibt Standard. ICY-Metadaten nur bei CORS-Freigabe; Apple-Titel manuell aus Zwischenablage (Titel | Interpret). Kein garantierter PWA-Rücksprung.
